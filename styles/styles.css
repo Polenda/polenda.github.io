@@ -112,6 +112,14 @@ main {
   padding: 2rem;
 }
 
+iframe.content {
+  display: block;
+  width: 100%;
+  border: none;
+  min-height: 600px;
+  overflow-y: auto;
+}
+
 .grid {
   display: flex;
   justify-content: center;
