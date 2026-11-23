@@ -478,7 +478,7 @@ var simplemaps_usmap_mapdata={
   locations: {
     "0": {
       name: "Woodley Lakes Golf Course",
-      description: "6,805 yard par 72 course in the Los Angeles San Fernando Valley. My Current home course with a personal course record of 94 (+22).",
+      description: "6,805 yard par 72 course in the Los Angeles San Fernando Valley. My Current home course with a personal course record of 89 (+17).",
       lat: 34.183,
       lng: -118.491,
       state: "CA",
